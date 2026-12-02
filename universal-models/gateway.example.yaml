@@ -27,4 +27,4 @@ model_list:
       model: anthropic/claude-sonnet-4-6
       api_key: os.environ/ANTHROPIC_API_KEY
 general_settings:
-  master_key: os.environ/CLAUDE_GATEWAY_TOKEN
+  master_key: os.environ/LITELLM_MASTER_KEY
